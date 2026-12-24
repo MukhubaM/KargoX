@@ -1,0 +1,22 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+.DS_Store
+
+# Backend
+app/backend/target/
+app/backend/.env
+app/backend/uploads/
+.mvn/wrapper/maven-wrapper.jar
+
+# Frontend
+app/frontend/node_modules/
+app/frontend/dist/
+
+# Env and logs
+.env
+.env.*
+!.env.example
+*.log
